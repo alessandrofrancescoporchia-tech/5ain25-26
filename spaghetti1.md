@@ -1,7 +1,8 @@
 # spaghetti aglio, olio e peperoncino
 il nostro piatto preferito
 ## ingredienti
-* spaghetti 
+* spaghetti numero 15
 * aglio
 * olio
-* peperoncino 
+* peperoncino
+* prezzemolo
